@@ -1,3 +1,5 @@
+# SLF4J Plus Documentation
+
 ## Using the Logger
 
 The Advanced Logger (ALogger) is an extension of the normal SLF4J logger interface and thus can be used similar to a SLF4J logger. Prerequisite is that you use SLF4J with Logback as logging backend.
