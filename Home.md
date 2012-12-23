@@ -1,1 +1,0 @@
-Welcome to the slf4j-plus wiki!
